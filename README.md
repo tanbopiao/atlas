@@ -74,3 +74,5 @@ See [Atlas Contributing Guide](./CONTRIBUTING.md) for more information.
 - 上游：alibaba/atlas（未归档，实质停更）
 - 许可：Apache-2.0（归外，可按许可对外服务）
 - 保存定位：架构深读素材；按「已定格上游」口径研究
+- 保存价值：大型 App 动态化工程样本：淘宝插件化框架的架构参照
+- 利用方案：深读（动态化架构与容器设计）；考题已提炼
