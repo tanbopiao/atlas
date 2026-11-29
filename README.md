@@ -64,3 +64,13 @@ ART     | 9.0             | Yes
 See [Atlas Contributing Guide](./CONTRIBUTING.md) for more information.
  No newline at end of file
 -->
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-11-29 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：alibaba/atlas（未归档，实质停更）
+- 许可：Apache-2.0（归外，可按许可对外服务）
+- 保存定位：架构深读素材；按「已定格上游」口径研究
